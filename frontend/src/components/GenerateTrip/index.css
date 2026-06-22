@@ -1,0 +1,95 @@
+
+.generate-trip-bg {
+  min-height: 100vh;
+  background-color: #f3f4f6;
+}
+
+.generate-trip-card {
+  width: 500px;
+
+  background-color: white;
+
+  margin: 50px auto;
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.generate-trip-heading {
+  color: #2563eb;
+
+  text-align: center;
+
+  margin-bottom: 10px;
+}
+
+.generate-trip-description {
+  text-align: center;
+
+  color: #6b7280;
+
+  margin-bottom: 30px;
+}
+
+.generate-trip-form {
+  display: flex;
+
+  flex-direction: column;
+}
+
+.label {
+  margin-bottom: 8px;
+
+  font-weight: 600;
+
+  color: #374151;
+}
+
+.input {
+  height: 45px;
+
+  padding-left: 15px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 10px;
+
+  margin-bottom: 20px;
+
+  outline: none;
+}
+
+.input:focus {
+  border: 2px solid #2563eb;
+}
+
+.generate-button {
+  height: 45px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background-color: #2563eb;
+
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+}
+
+.generate-button:hover {
+  background-color: #1d4ed8;
+}
+
+.error-message {
+  text-align: center;
+
+  color: red;
+
+  margin-top: 15px;
+}
